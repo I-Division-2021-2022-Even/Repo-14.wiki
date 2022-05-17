@@ -1,4 +1,4 @@
-# ARDUINO and Rotatory Telephone puzzle
+# Arduino and Rotatory Telephone puzzle
 **Source**-Playful Technology
 
 **Working Mechanism**-The code is the input from rotatory telephone, and if it is correct, the music is played. The sensor senses this audio input and unlocks the door. Similar puzzle can be used for unlocking the puzzle box.
