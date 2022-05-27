@@ -1,10 +1,15 @@
 # PUZZLE BOX
-## Source: Instructable
+## Source: Youtube
 ## **Working mechanism**
-### The box opens when the current passes through the electromagnet.The current flows through the electromagnet when all the LED glows.
-## **Link:** https://www.instructables.com/Electronic-Puzzle-Box/
+### Puzzle type:Auto maze.
+The box opens through linkage mechanism.
+The box unlocks when the metal ball reaches the end point of the maze.
+The sensor present at the end point detects the ball and thus the box gets unlocked.
+## **Link of the auto maze:** https://youtu.be/rWNsUjtBVE0
+## Linkage mechanism to unlock the puzzle box:https://youtu.be/D8KiOvg8rpM
 
-![image](https://user-images.githubusercontent.com/105111079/168478582-8e17bebb-197d-486a-b916-ece844305815.png)
-![image](https://user-images.githubusercontent.com/105111079/168478649-57f7f14b-cab7-4c54-b44c-f54ab599b015.png)
+![Screenshot (2)](https://user-images.githubusercontent.com/105111079/170660445-4ba401c2-8c33-41be-b434-eb91b94e27d1.png)
+
+
 
 
